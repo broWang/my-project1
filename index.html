@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电脑主机3D模型拆解演示Demo</title>
+    
+  <script type="module" crossorigin src="./assets/index-ed1d2e48.js"></script>
+  <link rel="stylesheet" href="./assets/index-17e8519e.css">
+</head>
+<body>
+    <div class="header">
+        电脑主机3D模型拆解演示Demo
+    </div>
+    <div class="container">
+        <div class="bom-panel">
+            <div class="bom-panel-header">设备列表树</div>
+            <div class="bom-tree-container">
+                <ul class="bom-tree" id="bomTree"></ul>
+            </div>
+        </div>
+        <div class="model-panel">
+            <div class="model-header">
+                <div class="model-title" id="modelTitle">加载中...</div>
+                <div class="explosion-tabs">
+                    <div class="tab active" data-mode="radial">3D拆解</div>
+                    <div class="tab" data-mode="horizontal">单向拆解</div>
+                </div>
+            </div>
+            <div class="model-canvas" id="modelCanvas"></div>
+            <div class="model-parameters">
+                <div class="parameters-header">
+                    <h3 id="parametersTitle">基本参数</h3>
+                </div>
+                <div class="parameters-content" id="parametersContent">
+                    请选择设备查看参数
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+</body>
+</html>
